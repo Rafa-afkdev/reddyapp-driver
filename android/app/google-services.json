@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "875493593327",
+    "project_id": "reddy-dashboard",
+    "storage_bucket": "reddy-dashboard.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:875493593327:android:0568c9d5c6186575a90b1a",
+        "android_client_info": {
+          "package_name": "com.reddy.reddy_customer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyABCuJephHnapoSF2g7bpJMtNYxZpE-s40"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:875493593327:android:37fa20b1de1f78caa90b1a",
+        "android_client_info": {
+          "package_name": "com.reddy.reddy_mobile_drivers"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyABCuJephHnapoSF2g7bpJMtNYxZpE-s40"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
